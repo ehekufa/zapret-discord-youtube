@@ -27,6 +27,14 @@ GoogleGstatic         = "https://www.gstatic.com"
 CloudflareWeb         = "https://www.cloudflare.com"
 CloudflareCDN         = "https://cdnjs.cloudflare.com"
 
+### Firebase
+FirebaseWeb            = "https://firebase.google.com"
+FirebaseHosting       = "https://web.app"
+FirebaseDatabase      = "https://firebaseio.com"
+FirebaseStorage       = "https://firebasestorage.googleapis.com"
+FirebaseAuth          = "https://identitytoolkit.googleapis.com"
+FirebaseMessaging     = "https://fcm.googleapis.com"
+
 ### Public DNS (PING-only)
 CloudflareDNS1111     = "PING:1.1.1.1"
 CloudflareDNS1001     = "PING:1.0.0.1"
